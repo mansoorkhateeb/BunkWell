@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BunkWell Attendance Calculator</title>
+  <style>
+    body { background: #f3f7fa; color: #172033; font: 16px/1.5 Arial, sans-serif; margin: 0; }
+    main { background: white; border-radius: 12px; box-shadow: 0 8px 26px #183b681a; margin: 40px auto; max-width: 680px; padding: 30px; }
+    h1 { color: #183b68; margin-top: 0; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    label { display: block; font-weight: 600; }
+    input { box-sizing: border-box; border: 1px solid #aeb9c5; border-radius: 5px; display: block; font: inherit; margin-top: 5px; padding: 9px; width: 100%; }
+    button, .link { background: #176b78; border: 0; border-radius: 5px; color: #fff; cursor: pointer; display: inline-block; font: inherit; margin-top: 18px; padding: 10px 16px; text-decoration: none; }
+    .hint { color: #536477; font-size: 14px; }
+    @media (max-width: 560px) { main { margin: 16px; padding: 22px; } .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BunkWell</h1>
+    <p>Check your attendance, upcoming classes needed, and safe bunks for one subject.</p>
+    <form action="attendance" method="post">
+      <div class="grid">
+        <label>Student name
+          <input name="studentName" type="text" maxlength="80" autocomplete="name" required>
+        </label>
+        <label>Subject name
+          <input name="subjectName" type="text" maxlength="100" required>
+        </label>
+        <label>Classes attended
+          <input name="attended" type="number" min="0" step="1" required>
+        </label>
+        <label>Total classes conducted
+          <input name="total" type="number" min="1" step="1" required>
+        </label>
+        <label>Target attendance (%)
+          <input name="targetPercent" type="number" min="1" max="99" step="0.01" value="75" required>
+        </label>
+      </div>
+      <p class="hint">Enter a target between 1% and 99%. You can view saved attendance cookies after submitting.</p>
+      <button type="submit">Calculate attendance</button>
+      <a class="link" href="attendance">Check saved attendance cookie</a>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<header class="site-header">
+  <div>
+    <p class="eyebrow">BunkWell · Unit-5 JSP</p>
+    <h1>Multi-Subject Watchlist</h1>
+    <p>Track attendance and plan your next classes across subjects.</p>
+  </div>
+  <span class="session-badge">Session-backed</span>
+</header>
