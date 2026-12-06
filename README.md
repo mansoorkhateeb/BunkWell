@@ -34,6 +34,37 @@ The project ships as **two independent web applications**, each showing a differ
 
 ---
 
+## 📸 Screenshots
+
+### 📋 JSP App — Multi-Subject Watchlist
+
+<p align="center">
+  <img src="docs/screenshots/jsp-watchlist.png" alt="Multi-subject watchlist showing attendance, classes to attend and safe bunks for four subjects" width="850">
+</p>
+
+### 🧮 Servlet App — Attendance Calculator
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/servlet-calculator.png" alt="Attendance calculator form">
+      <br><b>Enter your attendance</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/servlet-result.png" alt="Attendance result page">
+      <br><b>Get your result</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="docs/screenshots/servlet-cookies.png" alt="Saved attendance cookie page" width="60%">
+      <br><b>Saved cookies remember you</b>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🚀 Features
 
 ### 🧮 Servlet App — Attendance Calculator
@@ -91,6 +122,7 @@ BunkWell/
 │       ├── watchlist.jsp
 │       ├── header.jspf
 │       └── WEB-INF/web.xml
+├── docs/screenshots/                   # README screenshots
 ├── code.md                             # Full source listing
 └── README.md
 ```
